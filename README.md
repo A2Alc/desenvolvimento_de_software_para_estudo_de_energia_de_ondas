@@ -1,10 +1,10 @@
-WEF — Wave Energy Flux
+# **WEF — Wave Energy Flux**
 
 WEF is a small scientific software project for calculating the horizontal energy flux vector of surface gravity waves from bulk wave parameters. It includes implementations in Python, Julia, and GNU Octave.
 
 The function uses linear (Airy) wave theory and solves the dispersion relation iteratively to account for finite water depth. It returns the flux magnitude, eastward and northward components, and components perpendicular and parallel to the coast.
 
-Inputs
+## **Inputs**
 
 The function accepts:
 
@@ -24,7 +24,7 @@ dir_coast: seaward-facing coastline normal, in degrees clockwise from north.
 
 Wave products may report the direction from which waves come. Convert that direction to the propagation direction expected by WEF using (direction_from + 180) % 360.
 
-Outputs
+## **Outputs**
 
 The function returns five components, all in kW/m:
 
@@ -40,15 +40,15 @@ Ppar: alongshore component, positive to the right when facing seaward.
 
 The calculation estimates flux at the location represented by the input parameters. It does not simulate refraction, diffraction, or other wave transformations between that location and the coast.
 
-Implementations and examples
+## **Implementations and examples**
 
 Each language directory contains the wef function and an example script:
 
-Python: python/wef.py and python/example.py
+*Python*: python/wef.py and python/example.py
 
-Julia: julia/wef.jl and julia/example.jl
+*Julia*: julia/wef.jl and julia/example.jl
 
-GNU Octave: octave/wef.m and octave/example.m
+*GNU Octave*: octave/wef.m and octave/example.m
 
 Run the example from its directory:
 
@@ -56,11 +56,11 @@ python example.py
 
 julia example.jl
 
-example
+## **example**
 
 The examples read ondas_santos_2016.csv from C:\Users\andri\Downloads. Update the path in each example if the CSV is stored elsewhere. The dataset is a Copernicus Marine wave reanalysis for the Santos region, not an in-situ buoy record. The example uses illustrative local depth and coastline orientation; replace them with site-specific values for scientific interpretation.
 
-Requirements
+## **Requirements**
 
 Python example: Python, NumPy, and pandas.
 
@@ -68,11 +68,11 @@ Julia example: Julia.
 
 GNU Octave example: GNU Octave.
 
-License
+# **License**
 
 This project is distributed under the MIT License. See LICENSE.txt.
 
-Citation
+# **Citation**
 
 If you use this software, please cite the associated paper:
 
