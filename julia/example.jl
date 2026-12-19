@@ -1,7 +1,7 @@
 # Authors: Thalles A. A. Araújo (<https://orcid.org/0000-0002-6204-6886>), Andriee Alcazar (<https://orcid.org/0009-0003-1502-4945>) and Breylla Campos Carvalho (<https://orcid.org/0001-5131-6177>)
 # Contacts: <thalles.araujo@alumni.usp.br> <a.alcazar@unifesp.br>
 # Version: v1.0.0
-# If you use this code, please cite the article <https://joss.theoj.org/papers/10.21105/joss.01234>.
+# If you use this code, please cite the article <>.
 # Feel free to send suggestions for improvement to <thalles.araujo@alumni.usp.br> and <a.alcazar@unifesp.br>.
 # Implementations of this code in Julia, Python, and Octave are available at the repository
 
