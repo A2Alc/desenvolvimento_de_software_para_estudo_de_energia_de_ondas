@@ -94,4 +94,4 @@ Run `example.m` from the Octave example directory. The script adds the functionâ
 
 The first author acknowledges the Brazilian Navy for its support during the early stages of developing the algorithm. This project received no financial support.
 
-## References
+# References
